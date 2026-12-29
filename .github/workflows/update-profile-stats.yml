@@ -43,7 +43,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&size_weight=0.5&count_weight=0.5&hide_border=true&theme=github_dark
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&size_weight=0&count_weight=1&hide_border=true&theme=github_dark
           path: profile/languages-dark.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
@@ -52,7 +52,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&size_weight=0.5&count_weight=0.5&hide_border=true&theme=light_github
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&size_weight=0&count_weight=1&hide_border=true&theme=light_github
           path: profile/languages-light.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true

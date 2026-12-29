@@ -166,9 +166,9 @@
     <img src="https://github-stats-extended.vercel.app/api?username=CosmicCoderX&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=22d3ee&icon_color=818cf8&text_color=cbd5e1&ring_color=22d3ee" alt="CosmicCoderX GitHub Statistics" width="49%" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=CosmicCoderX&layout=compact&langs_count=6&size_weight=0.5&count_weight=0.5&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=cbd5e1" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=CosmicCoderX&layout=compact&langs_count=6&size_weight=0.5&count_weight=0.5&hide_border=true&bg_color=f8fafc&title_color=0e7490&text_color=334155" />
-    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=CosmicCoderX&layout=compact&langs_count=6&size_weight=0.5&count_weight=0.5&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=cbd5e1" alt="Most Used Programming Languages" width="49%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=CosmicCoderX&layout=compact&langs_count=6&size_weight=0&count_weight=1&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=cbd5e1" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=CosmicCoderX&layout=compact&langs_count=6&size_weight=0&count_weight=1&hide_border=true&bg_color=f8fafc&title_color=0e7490&text_color=334155" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=CosmicCoderX&layout=compact&langs_count=6&size_weight=0&count_weight=1&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=cbd5e1" alt="Most Used Programming Languages" width="49%" />
   </picture>
 </p>
 
