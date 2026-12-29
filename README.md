@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/CosmicCoderX">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=760&lines=Full-Stack+Developer+%7C+React+%26+TypeScript;Backend+Engineering+%7C+FastAPI+%26+Node.js;Applied+ML+%7C+XGBoost+%26+Computer+Vision;Problem+Solver+%7C+Java+%26+DSA+%C2%B7+1508+LeetCode" alt="Typing animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=760&lines=Full-Stack+Developer+%7C+React+%26+TypeScript;Backend+Engineering+%7C+FastAPI+%26+Node.js;Applied+ML+%7C+XGBoost+%26+Computer+Vision;Problem+Solver+%7C+Java+%26+DSA+%C2%B7+470%2B+LeetCode+%281591%29" alt="Typing animation" />
   </a>
 </p>
 
@@ -199,16 +199,17 @@
         <li><strong>Top 100 / 25,000+ teams</strong> — HackWithUttarPradesh 2025</li>
         <li><strong>Finalist</strong> — LegalSangam, IIIT Delhi</li>
         <li><strong>Finalist</strong> — IdeaStorm, IIT Roorkee</li>
-        <li><strong>Top 5 Finalist</strong> — Mind Flayer, IIMT</li>
+        <li><strong>2nd Runner-up</strong> — Mind Flayer, IIMT</li>
       </ul>
     </td>
     <td width="48%" valign="top">
       <h3>⚡ Competitive Programming</h3>
       <p>
-        <img src="https://img.shields.io/badge/LeetCode-170%2B%20Solved%20%7C%201508%20Rating-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /><br />
+        <img src="https://img.shields.io/badge/LeetCode-470%2B%20Solved%20%7C%201591%20Contest%20Rating-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /><br />
         <img src="https://img.shields.io/badge/Codeforces-1242%20Max%20Rating-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /><br />
-        <img src="https://img.shields.io/badge/CodeChef-1279%20Rating-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /><br />
-        <img src="https://img.shields.io/badge/HackerRank-4%E2%98%85%20Java-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank" />
+        <img src="https://img.shields.io/badge/CodeChef-1433%20CP%20%7C%201652%20DSA-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /><br />
+        <img src="https://img.shields.io/badge/GeeksforGeeks-100%2B%20Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" /><br />
+        <img src="https://img.shields.io/badge/HackerRank-5%E2%98%85%20Java-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank" />
       </p>
     </td>
   </tr>
