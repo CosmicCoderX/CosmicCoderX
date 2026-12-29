@@ -1,7 +1,7 @@
 <!-- Profile README: https://github.com/CosmicCoderX -->
 
 <p align="center">
-  <img src="./assets/banner.svg" alt="Suryakant Dwivedi — CosmicCoderX Animated Banner" width="100%" />
+  <img src="./assets/gemini-svg.svg" alt="Suryakant Dwivedi — Software Developer banner" width="100%" />
 </p>
 
 <p align="center">
@@ -206,7 +206,6 @@
       <h3>⚡ Competitive Programming</h3>
       <p>
         <img src="https://img.shields.io/badge/LeetCode-470%2B%20Solved%20%7C%201591%20Contest%20Rating-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /><br />
-        <img src="https://img.shields.io/badge/Codeforces-1242%20Max%20Rating-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /><br />
         <img src="https://img.shields.io/badge/CodeChef-1433%20CP%20%7C%201652%20DSA-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /><br />
         <img src="https://img.shields.io/badge/GeeksforGeeks-100%2B%20Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" /><br />
         <img src="https://img.shields.io/badge/HackerRank-5%E2%98%85%20Java-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank" />
